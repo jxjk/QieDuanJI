@@ -1,0 +1,30 @@
+# 棒材切断机自动化上料系统依赖包
+# UI框架
+PyQt5>=5.15.0
+pyqtgraph>=0.13.0
+
+# 通信协议
+opcua>=0.98.0
+pymodbus>=3.0.0
+pyserial>=3.5
+
+# 数据库
+sqlalchemy>=2.0.0
+pymysql>=1.0.0
+
+# 测试框架
+pytest>=7.0.0
+pytest-qt>=4.0.0
+pytest-cov>=4.0.0
+
+# 工具库
+numpy>=1.21.0
+pandas>=1.5.0
+python-dateutil>=2.8.0
+
+# 日志和配置
+pyyaml>=6.0
+colorlog>=6.0
+
+# 类型提示
+typing-extensions>=4.0.0
